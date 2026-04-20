@@ -1,8 +1,8 @@
 import re
+import sys
 from collections import namedtuple
 
 from first import Food, allergen_free_ingredients, parse
-from utils import lines
 
 
 def dangerous_ingredients(suspects: dict[str, set[str]]) -> dict[str, str]:
@@ -21,11 +21,12 @@ def part2(lines):
     return [ingredient for allergen, ingredient in sorted(dangerous.items())]
 
 if __name__ == '__main__':
-    print(','.join(part2(lines())))
+    print(','.join(part2(sys.stdin)))
 
 # ------------------------------
 
 from unittest import TestCase
+
 
 class TestDay21_2(TestCase):
     sample = [

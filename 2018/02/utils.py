@@ -1,10 +1,3 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def tuple_sum(a: tuple, b: tuple) -> tuple:
     return tuple(map(sum, zip(a, b)))
 

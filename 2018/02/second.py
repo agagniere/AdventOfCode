@@ -1,4 +1,5 @@
-from utils import lines
+import sys
+
 
 def part2_single(a: str, b: str) -> int:
     result = 0
@@ -14,11 +15,13 @@ def part2(lines) -> str:
     return ''
 
 if __name__ == '__main__':
-    print(part2(lines()))
+    lines = [l.strip('\n') for l in sys.stdin]
+    print(part2(lines))
 
 # ------------------------------
 
 from unittest import TestCase
+
 
 class TestDay2(TestCase):
 

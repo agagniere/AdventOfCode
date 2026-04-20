@@ -1,11 +1,6 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
+import sys
 
-board = [list(map(int, row)) for row in lines()]
+board = [list(map(int, row.strip('\n'))) for row in sys.stdin]
 print("Before any steps:\n{}".format('\n'.join([''.join(map(str, row)) for row in board])))
 
 total = 0

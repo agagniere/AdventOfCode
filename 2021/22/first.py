@@ -1,15 +1,9 @@
 #from collections import defaultdict
+import sys
 
 on = set()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
-for line in lines():
+for line in sys.stdin:
     ins, rest = line.split()
     bounds = [list(map(int, d[2:].split('..'))) for d in rest.split(',')]
     skip = False

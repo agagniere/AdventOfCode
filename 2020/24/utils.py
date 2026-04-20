@@ -1,10 +1,3 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 class Point:
     __match_args__ = ['x', 'y']
 

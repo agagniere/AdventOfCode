@@ -1,11 +1,5 @@
+import sys
 from collections import Counter, defaultdict
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 polymer = input()
 input()
@@ -15,8 +9,8 @@ for a, b in zip(polymer[:-1], polymer[1:]):
     pairs[a + b] += 1
 
 instructions = []
-for line in lines():
-    pair, new = line.split(' -> ')
+for line in sys.stdin:
+    pair, new = line.strip('\n').split(' -> ')
     instructions += [(pair, new)]
 
 for step in range(40):

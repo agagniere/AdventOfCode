@@ -1,6 +1,9 @@
-from utils import lines, Point
+import sys
 from collections import defaultdict
-from first import tokenize, flip, count
+
+from first import count, flip, tokenize
+from utils import Point
+
 
 def next_day(tiles):
     result = defaultdict(bool)
@@ -27,7 +30,7 @@ def next_day(tiles):
 
 if __name__ == '__main__':
     tiles = defaultdict(bool)
-    for line in lines():
+    for line in sys.stdin:
         flip(tiles, line)
     for day in range(100):
         tiles = next_day(tiles)

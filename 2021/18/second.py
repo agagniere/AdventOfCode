@@ -1,3 +1,6 @@
+import sys
+
+
 class Snailfish:
     @classmethod
     def from_string(cls, string):
@@ -103,14 +106,7 @@ class Pair(Snailfish):
 
 
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
-numbers = [Snailfish.from_string(line) for line in lines()]
+numbers = [Snailfish.from_string(line) for line in sys.stdin]
 M = 0
 for i, n in enumerate(numbers):
     for j, m in enumerate(numbers):

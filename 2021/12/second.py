@@ -1,16 +1,10 @@
+import sys
 from collections import defaultdict, deque
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 topo = defaultdict(list)
 
-for line in lines():
-    a, b = line.split('-')
+for line in sys.stdin:
+    a, b = line.strip('\n').split('-')
     topo[a] += [b]
     topo[b] += [a]
 

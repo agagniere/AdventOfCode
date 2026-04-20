@@ -1,3 +1,5 @@
+import sys
+
 score_per_char = {
     ')': 3,
     ']': 57,
@@ -12,17 +14,10 @@ brackets = {
     '<': '>'
 }
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 total = 0
-for line in lines():
+for line in sys.stdin:
     queue = []
-    for c in line:
+    for c in line.strip('\n'):
         if c in brackets:
             queue.append(brackets[c])
         elif queue and c != queue.pop():

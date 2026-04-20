@@ -1,14 +1,13 @@
 import re
+import sys
 from collections import namedtuple
-
-from utils import lines
 
 Food = namedtuple('Food', ['allergens', 'ingredients'])
 
 form = re.compile(r'(\w+ )+\(contains (\w+)\)')
 
 def parse(line: str) -> Food:
-    ingredients, allergens = line.split('(')
+    ingredients, allergens = line.strip('\n').split('(')
     allergens = allergens.removeprefix('contains ').removesuffix(')')
     return Food(allergens.split(', '),
                 set(ingredients.split()))
@@ -37,11 +36,12 @@ def part1(lines):
     return result
 
 if __name__ == '__main__':
-    print(part1(lines()))
+    print(part1(sys.stdin))
 
 # ------------------------------
 
 from unittest import TestCase
+
 
 class TestDay21_1(TestCase):
     cases = {

@@ -1,3 +1,6 @@
+import sys
+
+
 class Snailfish:
     @classmethod
     def from_string(cls, string):
@@ -97,15 +100,8 @@ class Pair(Snailfish):
 
 
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
-S = Snailfish.from_string(next(lines()))
-for line in lines():
+S = Snailfish.from_string(next(sys.stdin))
+for line in sys.stdin:
     S += Snailfish.from_string(line)
     S.reduce()
     print(S, S.magnitude())

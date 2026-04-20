@@ -1,5 +1,8 @@
-from utils import lines, Point
+import sys
 from collections import defaultdict
+
+from utils import Point
+
 
 def tokenize(line: str):
     acc = None
@@ -12,7 +15,7 @@ def tokenize(line: str):
 
 def flip(tiles: dict, instructions: str):
     pos = Point(0,0)
-    for token in tokenize(instructions):
+    for token in tokenize(instructions.strip('\n')):
         pos = pos.next(token)
     tiles[pos] = not tiles[pos]
 
@@ -21,6 +24,6 @@ def count(tiles: dict):
 
 if __name__ == '__main__':
     tiles = defaultdict(bool)
-    for line in lines():
+    for line in sys.stdin:
         flip(tiles, line)
     print(count(tiles))

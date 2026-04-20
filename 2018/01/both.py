@@ -1,9 +1,4 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
+import sys
 
 def find_duplicate(changes: list[int]):
     seen = set()
@@ -16,7 +11,7 @@ def find_duplicate(changes: list[int]):
             freq += change
 
 
-changes = [int(line) for line in lines()]
+changes = [int(line) for line in sys.stdin]
 
 print('Resulting frequency:', sum(changes))
 print('First repeated frequency:', find_duplicate(changes))

@@ -1,9 +1,5 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
+import sys
+
 
 def give(s):
     for c in s:
@@ -26,7 +22,7 @@ apply = {
 mem = {c:0 for c in "xyzw"}
 translate = lambda x: mem[x] if x in mem else int(x)
 
-prog = [(line.split()[0], line.split()[1:]) for line in lines()]
+prog = [(line.split()[0], line.split()[1:]) for line in sys.stdin]
 
 for ins, args in prog:
     mem[args[0]] = apply[ins](*map(translate, args))

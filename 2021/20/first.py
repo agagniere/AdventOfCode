@@ -1,3 +1,4 @@
+import sys
 class Point:
     def __init__(self, x, y):
         self.x, self.y = x, y
@@ -20,19 +21,12 @@ class Point:
     def __hash__(self):
         return (self.x, self.y).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 dep = [Point(i % 3 - 1, i // 3 - 1) for i in range(9)]
 
 canvas = [c == '#' for c in input()]
 input()
 
-image = list(lines())
+image = [line.strip('\n') for line in sys.stdin]
 W, H = len(image[0]), len(image)
 pixels = set()
 for y, row in enumerate(image):

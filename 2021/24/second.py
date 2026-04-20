@@ -1,14 +1,9 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
+import sys
 
 smallest = ['?'] * 14
 largest = ['?'] * 14
 stack = []
-for i, line in enumerate(lines()):
+for i, line in enumerate(sys.stdin):
     a, b = map(int, line.split())
     if b < 0:
         j, p = stack.pop()

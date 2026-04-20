@@ -1,4 +1,6 @@
-from heapq import heappush, heappop
+import sys
+from heapq import heappop, heappush
+
 
 class Point:
     def __init__(self, x, y):
@@ -22,14 +24,7 @@ class Point:
     def __hash__(self):
         return (self.x, self.y).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
-board = [list(map(int, row)) for row in lines()]
+board = [list(map(int, row.strip('\n'))) for row in sys.stdin]
 dim_board = Point(len(board[0]), len(board))
 dim_cave = dim_board * 5
 start = Point(0,0)

@@ -1,3 +1,6 @@
+import sys
+
+
 class Point:
     def __init__(self, x, y):
         self.x, self.y = x, y
@@ -13,20 +16,14 @@ class Point:
     def __hash__(self):
         return (self.x, self.y).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 dots = []
-for line in lines():
+for line in sys.stdin:
+    line = line.strip('\n')
     if not line:
         break
     dots += [Point(*map(int, line.split(',')))]
 
-axe, v = next(lines()).split()[2].split('=')
+axe, v = next(sys.stdin).split()[2].split('=')
 v = int(v)
 axe = "xy".index(axe)
 for dot in dots:

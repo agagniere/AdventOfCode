@@ -1,11 +1,5 @@
+import sys
 from collections import Counter, defaultdict
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 polymer = input()
 input()
@@ -17,8 +11,8 @@ print(dict(pairs))
 print(freq)
 
 instructions = []
-for line in lines():
-    pair, new = line.split(' -> ')
+for line in sys.stdin:
+    pair, new = line.strip('\n').split(' -> ')
     instructions += [(pair, new)]
 
 for step in range(10):

@@ -1,22 +1,25 @@
+import sys
 from collections import Counter
-from math import prod
 from functools import reduce
+from math import prod
 
-from utils import lines, tuple_sum
+from utils import tuple_sum
+
 
 def part1_single(line: str) -> (bool, bool):
-    inverse = {v:k for k,v in Counter(line).items()}
+    inverse = {v:k for k,v in Counter(line.strip('\n')).items()}
     return 2 in inverse, 3 in inverse
 
 def part1(lines) -> int:
     return prod(reduce(tuple_sum, map(part1_single, lines)))
 
 if __name__ == '__main__':
-    print(part1(lines()))
+    print(part1(sys.stdin))
 
 # ------------------------------
 
 from unittest import TestCase
+
 
 class TestDay2_1(TestCase):
 

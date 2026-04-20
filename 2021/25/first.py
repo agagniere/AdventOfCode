@@ -1,10 +1,4 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
+import sys
 class Point:
     def __init__(self, x, y):
         self.x, self.y = x, y
@@ -35,7 +29,7 @@ class Point:
             for x in range(self.x):
                 yield Point(x, y)
 
-board = list(lines())
+board = [line.strip('\n') for line in sys.stdin]
 bounds = Point(len(board[0]), len(board))
 
 east = set()
