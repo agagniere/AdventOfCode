@@ -23,14 +23,9 @@ jobs:
         run: |
           # Without this line, the values set inside the loop wouldnt persist
           out="README.md"
-          cat <<-'EOF' > $out
-          # Advent of Code
-
-          My solutions for the [Advent of Code](https://adventofcode.com), a challenge started by [200,000+](https://adventofcode.com/2023/stats) coders
-
-          ### Progress
-          EOF
-          bash generate_report.sh >> $out
+          head -26 $out > tmp.txt
+          bash generate_report.sh >> tmp.txt
+          mv tmp.txt $out
       - name: Commit change
         uses: EndBug/add-and-commit@v9
         with:

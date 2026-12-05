@@ -2,7 +2,28 @@
 
 My solutions for the [Advent of Code](https://adventofcode.com), a challenge started by [200,000+](https://adventofcode.com/2023/stats) coders
 
-### Progress
+## Progress
+
+### Self-report
+
+```
+[2026] 10* / 24*
+[2025] 24* / 24*
+[2024] 39* / 50*
+[2023] 45* / 50*
+[2022] 50* / 50*
+[2021] 45* / 50*
+[2020] 46* / 50*
+[2019] 16* / 50*
+[2018]  4* / 50*
+[2017] 14* / 50*
+[2016]
+[2015] 10* / 50*
+Total stars: 303*
+```
+
+### Commited in this repo
+
 | Day |[2015](https://adventofcode.com/2015)|[2017](https://adventofcode.com/2017)|[2018](https://adventofcode.com/2018)|[2019](https://adventofcode.com/2019)|[2020](https://adventofcode.com/2020)|[2021](https://adventofcode.com/2021)|[2022](https://adventofcode.com/2022)|[2023](https://adventofcode.com/2023)|[2024](https://adventofcode.com/2024)|[2025](https://adventofcode.com/2025)|[2026](https://adventofcode.com/2026)|
 | --: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
 | 01  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
