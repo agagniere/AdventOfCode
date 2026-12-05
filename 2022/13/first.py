@@ -1,6 +1,7 @@
-from utils import *
 from functools import cmp_to_key
 from math import prod
+
+from utils import *
 
 B = store_nonempty_lines()
 B = list(map(eval, B))

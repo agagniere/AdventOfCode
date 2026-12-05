@@ -1,4 +1,7 @@
+from sys import stdin
+
 from utils import *
+
 
 def solve(droplets: list) -> int:
     lava = set(droplets)
@@ -7,4 +10,4 @@ def solve(droplets: list) -> int:
         faces += 6 - sum(1 for n in d.neighbors() if n in lava)
     return faces
 
-print(solve(parse(lines())))
+print(solve(parse(stdin)))

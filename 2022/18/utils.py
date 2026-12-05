@@ -28,12 +28,5 @@ class Point:
     def __repr__(self): return "({} {} {})".format(self.x, self.y, self.z)
     def __hash__(self): return (self.x, self.y, self.z).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def parse(iterable) -> list:
     return [Point(*map(int, line.split(','))) for line in iterable]

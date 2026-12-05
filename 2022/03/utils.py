@@ -1,7 +1,7 @@
-import sys
 from itertools import zip_longest
+from sys import stdin
 
-lines = map(str.strip, sys.stdin.readlines())
+lines = map(str.strip, stdin)
 
 def priority(c):
     return ord(c) - ord('a') + 1 if c.islower() else ord(c) - ord('A') + 27

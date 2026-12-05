@@ -1,5 +1,8 @@
-from utils import *
 from collections import deque
+from sys import stdin
+
+from utils import *
+
 
 def solve(droplets: list) -> int:
     lava = set(droplets)
@@ -25,4 +28,4 @@ def solve(droplets: list) -> int:
                         fringe.append(jump)
     return faces
 
-print(solve(parse(lines())))
+print(solve(parse(stdin)))

@@ -1,6 +1,9 @@
-from utils import *
 from collections import deque
 from heapq import heappop, heappush
+from sys import stdin
+
+from utils import *
+
 
 def bfs(start: str, topo: dict, interest: set) -> dict:
     fringe = deque([(0, start)])
@@ -16,7 +19,7 @@ def bfs(start: str, topo: dict, interest: set) -> dict:
                 fringe.append( (dist + 1, n) )
     return result
 
-topo, rates = parse(lines())
+topo, rates = parse(stdin)
 print(len(rates))
 
 valves = [k for k, v in rates.items() if v]

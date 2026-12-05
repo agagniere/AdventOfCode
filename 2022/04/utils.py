@@ -1,7 +1,7 @@
-import sys
 from itertools import zip_longest
+from sys import stdin
 
-lines = map(str.strip, sys.stdin.readlines())
+lines = map(str.strip, stdin)
 
 def create_range(text):
     start, end = map(int, text.split('-'))

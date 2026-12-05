@@ -1,5 +1,6 @@
 import math
 
+
 class Point:
     def __init__(self, x, y): self.x, self.y = x, y
     def taxi_distance(self, other): return abs(self.x - other[0]) + abs(self.y - other[1])
@@ -32,13 +33,6 @@ delta = {
     'R': Point(1, 0)
 }
 
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 def solve(length, instructions) -> set:
     rope = [Point(0,0) for _ in range(length)]

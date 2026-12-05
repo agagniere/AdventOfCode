@@ -1,4 +1,7 @@
+from sys import stdin
+
 from utils import *
+
 
 def sensors_in_range(p, sensors: list) -> int:
     result = 0
@@ -7,7 +10,7 @@ def sensors_in_range(p, sensors: list) -> int:
             result += 1
     return result
 
-sensors, _ = parse(lines())
+sensors, _ = parse(stdin)
 L = 20
 #L = 4000000
 print(sensors)

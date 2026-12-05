@@ -1,4 +1,6 @@
 from collections import defaultdict
+from sys import stdin
+
 
 class Point:
     def __init__(self, x, y): self.x, self.y = x, y
@@ -16,13 +18,6 @@ class Point:
     def __str__(self): return "({}, {})".format(self.x, self.y)
     def __repr__(self): return "({} {})".format(self.x, self.y)
     def __hash__(self): return (self.x, self.y).__hash__()
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 def parse(iterable) -> list:
     elves = []
@@ -49,7 +44,7 @@ neighbors = [
     [( 1, 0), ( 1, -1), ( 1, 1)]
 ]
 
-elves = parse(lines())
+elves = parse(stdin)
 S = set(elves)
 display(S)
 for turn in range(10):

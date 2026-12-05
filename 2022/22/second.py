@@ -1,3 +1,5 @@
+from sys import stdin
+
 ORTHO = {
     '#': '[]',
     '.': '`.',
@@ -145,15 +147,8 @@ class Face:
     def __str__(self):
         return '\n'.join(''.join(map(ORTHO.__getitem__, line)) for line in self.chars)
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def parse(iterable):
-    all_lines = list(iterable)
+    all_lines = [line.rstrip('\n') for line in iterable]
     return all_lines[:-2], all_lines[-1]
 
 def get_cube(net):
@@ -167,7 +162,7 @@ def get_cube(net):
                                   Point(x, y)))
     return faces, side
 
-net, instructions = parse(lines())
+net, instructions = parse(stdin)
 faces, side = get_cube(net)
 movement = MOVEMENT_INPUT if side == 50 else MOVEMENT_SAMPLE
 

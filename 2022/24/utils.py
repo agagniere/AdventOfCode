@@ -1,4 +1,5 @@
-from heapq import heappush, heappop
+from heapq import heappop, heappush
+from sys import stdin
 
 delta_from_facing = {
     '>': (1, 0),
@@ -28,14 +29,7 @@ class Point:
     def __repr__(self): return "({} {})".format(self.x, self.y)
     def __hash__(self): return (self.x, self.y).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
-initial = list(lines())
+initial = list(map(str.strip, stdin))
 non_wall = set(Point(x, y) for y, row in enumerate(initial) for x, c in enumerate(row) if c != '#')
 
 wind = [list()]

@@ -1,6 +1,8 @@
+from sys import stdin
+
 from utils import *
 
-dirs = tree(lines())
+dirs = tree(stdin)
 capacity = 70000000
 wanted_free = 30000000
 used = dirs['/'].size

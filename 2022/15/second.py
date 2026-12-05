@@ -1,4 +1,7 @@
+from sys import stdin
+
 from utils import *
+
 
 def edges(sensor: Point, radius: int):
     for i, y in enumerate(range(sensor.y - radius, sensor.y)):
@@ -14,7 +17,7 @@ def is_blindspot(pos, sensors: list) -> bool:
             return False
     return True
 
-sensors, _ = parse(lines())
+sensors, _ = parse(stdin)
 sensors.sort(key=lambda x:x[1])
 max_x = max(p[0].x for p in sensors)
 for sensor, radius in sensors:

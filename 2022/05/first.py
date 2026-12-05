@@ -1,9 +1,11 @@
+from sys import stdin
+
 from utils import *
 
-drawing = next(non_empty_line_group(lines()))
+drawing = next(non_empty_line_group(stdin))
 stacks = extract_stacks(drawing)
 
-for line in lines():
+for line in stdin:
     count, src, dst = map(int, filter(str.isdigit, line.split()))
     move = stacks[src - 1][-count:]
     del stacks[src - 1][-count:]

@@ -7,9 +7,3 @@ do_op = {
     '/': int.__floordiv__
 }
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break

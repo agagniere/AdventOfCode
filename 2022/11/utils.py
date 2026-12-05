@@ -1,6 +1,6 @@
-import sys
-from math import prod
 import math
+from math import prod
+
 
 def make_operation(string):
     if string == 'old * old':
@@ -43,16 +43,9 @@ class Monkey:
             monkeys[self.throw[item % self.divisor == 0]].items.append(item)
         self.items = []
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def non_empty_line_group(iterable):
     acc = []
-    for line in iterable:
+    for line in map(str.strip, iterable):
         if line:
             acc.append(line)
         elif acc:

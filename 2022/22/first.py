@@ -1,3 +1,5 @@
+from sys import stdin
+
 
 class Point:
     def __init__(self, x, y): self.x, self.y = x, y
@@ -16,15 +18,8 @@ class Point:
     def __repr__(self): return "({} {})".format(self.x, self.y)
     def __hash__(self): return (self.x, self.y).__hash__()
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
-
-board = list(lines())
+board = [line.strip('\n') for line in stdin]
 instructions = board[-1]
 board = board[:-2]
 L = max(map(len, board))

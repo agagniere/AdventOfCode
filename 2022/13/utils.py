@@ -1,12 +1,8 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
+from sys import stdin
+
 
 def store_nonempty_lines():
-    return [line for line in lines() if line]
+    return [line for line in map(str.strip, stdin) if line]
 
 def compare(A, B):
     if type(A) != type(B):

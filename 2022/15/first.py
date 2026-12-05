@@ -1,4 +1,7 @@
+from sys import stdin
+
 from utils import *
+
 
 def slice_edges(y: int, sensor: Point, radius: int):
     v_dist = abs(sensor.y - y)
@@ -7,7 +10,7 @@ def slice_edges(y: int, sensor: Point, radius: int):
     half = radius - v_dist
     return set(range(sensor.x - half, sensor.x + half + 1))
 
-sensors, beacons = parse(lines())
+sensors, beacons = parse(stdin)
 
 y = [10, 2000000][len(sensors) > 20]
 in_range = set()

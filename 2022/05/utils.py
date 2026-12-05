@@ -1,13 +1,7 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def non_empty_line_group(iterable):
     acc = []
     for line in iterable:
+        line = line.rstrip('\n')
         if line:
             acc.append(line)
         elif acc:

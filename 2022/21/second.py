@@ -1,9 +1,12 @@
+from sys import stdin
+
 from utils import *
+
 
 def parse(iterable):
     constant = {}
     equation = {'humn': None}
-    queue = deque(iterable)
+    queue = deque(map(str.strip, iterable))
     print(len(queue))
     while queue:
         line = queue.popleft()
@@ -22,7 +25,7 @@ def parse(iterable):
                 equation[key] = op, constant.get(a, a), constant.get(b, b)
     return equation
 
-tree = parse(lines())
+tree = parse(stdin)
 print(len(tree))
 
 order = []

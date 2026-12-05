@@ -1,8 +1,9 @@
 from math import prod
-import sys
+from sys import stdin
+
 
 def store_forest():
-    return [list(map(int, line.strip())) for line in sys.stdin.readlines()]
+    return [list(map(int, line)) for line in map(str.strip, stdin)]
 
 def columns(forest :list):
     return [[row[i] for row in forest] for i in range(len(forest[0]))]

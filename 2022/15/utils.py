@@ -1,4 +1,3 @@
-
 class Point:
     def __init__(self, x, y): self.x, self.y = x, y
     def taxi_distance(self, other): return abs(self.x - other[0]) + abs(self.y - other[1])
@@ -23,13 +22,6 @@ class Point:
     def __str__(self): return "({}, {})".format(self.x, self.y)
     def __repr__(self): return "({} {})".format(self.x, self.y)
     def __hash__(self): return (self.x, self.y).__hash__()
-
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
 
 def parse_quarter(s: str) -> int:
     return int(''.join(c for c in s if c.isdigit() or c=='-'))

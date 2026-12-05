@@ -1,6 +1,6 @@
-import sys
+from sys import stdin
 
-lines = map(str.strip, sys.stdin.readlines())
+lines = map(str.strip, stdin)
 
 def convert(letter):
     return 'ABCXYZ'.index(letter) % 3

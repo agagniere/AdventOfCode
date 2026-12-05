@@ -1,8 +1,11 @@
+from sys import stdin
+
 from utils import *
+
 
 def parse(iterable):
     constant = {}
-    queue = deque(iterable)
+    queue = deque(map(str.strip, iterable))
     print(len(queue))
     while queue:
         line = queue.popleft()
@@ -17,4 +20,4 @@ def parse(iterable):
                 queue.append(line)
     return constant
 
-print(parse(lines())['root'])
+print(parse(stdin)['root'])

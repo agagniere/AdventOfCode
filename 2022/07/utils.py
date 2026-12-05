@@ -1,5 +1,3 @@
-import sys
-
 class File:
     def __init__(self, name, size):
         self.name = name
@@ -25,18 +23,11 @@ class Dir:
         for c in sorted(self.children, key=lambda x:x.name):
             c.print(depth + 1)
 
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def tree(session):
     current = []
     dirs  = {'/':Dir('/')}
 
-    for line in session:
+    for line in map(str.strip, session):
         if line[0] == '$':
             cmd = line[2:4]
             if cmd == 'cd':

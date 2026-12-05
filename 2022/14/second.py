@@ -1,3 +1,5 @@
+from sys import stdin
+
 from utils import *
 
-print(solve(*parse(lines()), False))
+print(solve(*parse(stdin), False))
