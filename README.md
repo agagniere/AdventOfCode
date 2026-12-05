@@ -8,8 +8,8 @@ My solutions for the [Advent of Code](https://adventofcode.com), a challenge sta
 | 01  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
 | 02  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
 | 03  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
-| 04  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 05  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
+| 04  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
+| 05  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
 | 06  ||:star::star:|||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
 | 07  ||:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
 | 08  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|
@@ -30,6 +30,6 @@ My solutions for the [Advent of Code](https://adventofcode.com), a challenge sta
 | 23  |||||||:star::star:|:star:|||
 | 24  |||||:star::star:|:star::star:|:star::star:|:star:|||
 | 25  |||||:star:|:star:|:star::star:||:star:||
-| Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35 | 8 | 6
+| Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35 | 8 | 10
 
-Total stars: 273
+Total stars: 277
