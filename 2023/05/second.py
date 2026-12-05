@@ -1,8 +1,13 @@
+# /// script
+# dependencies = ["more-itertools"]
+# ///
 from collections import defaultdict
+from sys import stdin
+
+from more_itertools import grouper
 
 from first import parser
-from more_itertools import grouper
-from utils import debug, lines
+from utils import debug
 
 
 class Range:
@@ -37,7 +42,7 @@ if __name__ == '__main__':
     for start, length in grouper(map(int, input().split(':')[1].split()), 2, 'strict'):
         target['seed'].append(Range(start, start + length))
 
-    for domain, codomain, conversions in parser(lines()):
+    for domain, codomain, conversions in parser(stdin):
         to_convert = target[domain]
         debug(f'f:  {domain:11} |->', codomain)
         for subdomain, delta in conversions:

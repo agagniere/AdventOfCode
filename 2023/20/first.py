@@ -1,7 +1,7 @@
-from utils import lines
+from collections import defaultdict, deque, namedtuple
 from enum import IntEnum, auto
-from collections import defaultdict, namedtuple, deque
 from math import prod
+from sys import stdin
 
 Pulse = namedtuple('Pulse', ['is_high', 'sender', 'recipient'])
 
@@ -51,7 +51,7 @@ class Output(Module):
 def parse(lines: list[str]) -> (dict[str, Module], dict[str, list[str]]):
     by_name = defaultdict(Output)
     topo = defaultdict(list)
-    for line in lines:
+    for line in map(str.strip, lines):
         source, destinations = line.split(' -> ')
         name = ''.join(filter(str.isalpha, source))
         by_name[name] = {'%': FlipFlop, '&': Conjunction, 'b': Broadcast}[source[0]]()
@@ -81,4 +81,4 @@ def press_button(modules: dict[str, Module], topology: dict[str, list[str]], tim
     return prod(count.values())
 
 if __name__ == '__main__':
-    print(press_button(*parse(lines()), 1000))
+    print(press_button(*parse(stdin), 1000))

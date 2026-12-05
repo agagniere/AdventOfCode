@@ -1,9 +1,10 @@
 from collections import defaultdict
 from math import prod
+from sys import stdin
 
-from utils import Point, lines
+from utils import Point
 
-board = list(lines())
+board = list(map(str.strip, stdin))
 gears = defaultdict(list)
 adjacent = dict()
 

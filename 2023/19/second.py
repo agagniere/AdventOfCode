@@ -1,9 +1,9 @@
 import re
 from collections import namedtuple
 from math import prod
+from sys import stdin
 
 from first import Part
-from utils import lines
 
 Condition = namedtuple('Condition', ['field', 'comparator', 'threshold', 'destination'])
 
@@ -21,7 +21,7 @@ def create_workflow(instructions):
 
 def read_workflow(lines):
     result = {}
-    for line in lines:
+    for line in map(str.strip, lines):
         if not line:
             break
         name, code = line.split('{')
@@ -31,7 +31,7 @@ def read_workflow(lines):
 
 if __name__ == '__main__':
 
-    workflows = read_workflow(lines())
+    workflows = read_workflow(stdin)
 
     def explore(workflow, bounds):
         if workflow == 'R':

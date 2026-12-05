@@ -1,6 +1,7 @@
 from collections import deque
+from sys import stdin
 
-from utils import Point, lines
+from utils import Point
 
 MOVE = {
     'R': (1, 0),
@@ -32,7 +33,7 @@ def dig_inside(edge, range_x, range_y):
     return len(range_x) * len(range_y) - len(seen)
 
 if __name__ == '__main__':
-    edge = dig_edge(lines())
+    edge = dig_edge(stdin)
     My = max(map(lambda p:p[1], edge))
     my = min(map(lambda p:p[1], edge))
     Mx = max(map(lambda p:p[0], edge))

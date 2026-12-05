@@ -1,4 +1,4 @@
-from utils import lines
+from sys import stdin
 
 
 def parse(line: str) -> list[int]:
@@ -14,7 +14,7 @@ def part1(lines) -> int:
     return sum(extrapolate(parse(line)) for line in lines)
 
 if __name__ == '__main__':
-    print(part1(lines()))
+    print(part1(stdin))
 
 # ------------------------------
 

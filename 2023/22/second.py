@@ -1,5 +1,7 @@
-from utils import Point, lines
 from collections import namedtuple
+from sys import stdin
+
+from utils import Point
 
 # x
 # 17734
@@ -18,7 +20,7 @@ def parse(lines):
 Block = namedtuple('Block', ['index', 'cubes', 'supported_by', 'supporting'])
 
 if __name__ == '__main__':
-    blocks = sorted(parse(lines()), key=lambda l: (l[0].z, l[0].y, l[0].x))
+    blocks = sorted(parse(stdin), key=lambda l: (l[0].z, l[0].y, l[0].x))
     down = {}
     downed_blocks = []
     for i, block in enumerate(blocks):

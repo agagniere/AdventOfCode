@@ -1,6 +1,8 @@
-from utils import Point, lines
+from sys import stdin
 
-board = list(lines())
+from utils import Point
+
+board = list(map(str.strip, stdin))
 
 adjacent = {}
 for y, line in enumerate(board):

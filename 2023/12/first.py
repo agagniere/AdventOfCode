@@ -1,6 +1,5 @@
 from functools import cache
-
-from utils import lines
+from sys import stdin
 
 # Constants
 
@@ -48,7 +47,7 @@ def part1(lines) -> int:
 # Entrypoint
 
 if __name__ == '__main__':
-    print(part1(lines()))
+    print(part1(stdin))
 
 # ------------------------------
 

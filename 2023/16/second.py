@@ -1,7 +1,8 @@
 from collections import defaultdict
+from sys import stdin
 
 from first import count_energy
-from utils import Point, lines
+from utils import Point
 
 
 def part2(lines: list[str]) -> int:
@@ -19,4 +20,4 @@ def part2(lines: list[str]) -> int:
     return max(results)
 
 if __name__ == '__main__':
-    print(part2(list(lines())))
+    print(part2(list(map(str.strip, stdin))))

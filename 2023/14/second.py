@@ -1,8 +1,9 @@
 from collections import Counter
 from enum import IntEnum, auto
 from functools import cache
+from sys import stdin
 
-from utils import Point, lines
+from utils import Point
 
 
 @cache
@@ -52,5 +53,5 @@ def cycle(lines: list[str], times: int):
     return sum(load_left(col) for col in prev)
 
 if __name__ == '__main__':
-    print(cycle(list(lines()), 1000000000))
+    print(cycle(list(map(str.strip, stdin)), 1000000000))
     print(tilt_left.cache_info())

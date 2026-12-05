@@ -1,4 +1,6 @@
-from utils import Point, lines, split
+from sys import stdin
+
+from utils import Point, split
 
 
 class Part1:
@@ -24,7 +26,7 @@ class Part1:
         return total.x + 100 * total.y
 
 if __name__ == '__main__':
-    print(Part1.process(split(lines())))
+    print(Part1.process(split(stdin)))
 
 # ------------------------------
 

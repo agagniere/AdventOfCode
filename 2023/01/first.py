@@ -1,4 +1,4 @@
-from utils import lines
+from sys import stdin
 
 
 def extractValue(line):
@@ -6,4 +6,4 @@ def extractValue(line):
     return int(digits[0] + digits[-1])
 
 if __name__ == '__main__':
-    print(sum(map(extractValue, lines())))
+    print(sum(map(extractValue, stdin)))

@@ -1,5 +1,7 @@
+from sys import stdin
+
 from first import expand, measure_pair_distances, parse
-from utils import Point, lines
+from utils import Point
 
 # Functions
 
@@ -9,7 +11,7 @@ def part2(lines: list[str], factor: int = 1000000) -> int:
 # Entrypoint
 
 if __name__ == '__main__':
-    print(part2(list(lines())))
+    print(part2(list(stdin)))
 
 # ------------------------------
 

@@ -1,4 +1,6 @@
-from utils import Point, lines
+from sys import stdin
+
+from utils import Point
 
 # Constants
 
@@ -10,6 +12,7 @@ def parse(lines: list[str]) -> (list[Point], dict[int, int]):
     galaxies = []
     empty = [0, 0]
     expand = [dict(), dict()]
+    lines = list(map(str.strip, lines))
     for y, line in enumerate(lines):
         if set(line) == {'.'}:
             empty[Y] += 1
@@ -42,7 +45,7 @@ def part1(lines: list[str]) -> int:
 # Entrypoint
 
 if __name__ == '__main__':
-    print(part1(list(lines())))
+    print(part1(list(stdin)))
 
 # ------------------------------
 

@@ -1,9 +1,12 @@
-from utils import lines, Point
-from collections import namedtuple, deque
+from collections import deque, namedtuple
+from sys import stdin
+
+from utils import Point
+
 
 def parse(lines) -> dict[Point, str]:
     board = {}
-    for y, line in enumerate(lines):
+    for y, line in enumerate(map(str.strip, lines)):
         for x, c in enumerate(line):
             if c != '#':
                 board[Point(x,y)] = c
@@ -45,4 +48,4 @@ def find_longest(board: dict[Point, str]):
     return max(hikes)
 
 if __name__ == '__main__':
-    print(find_longest(parse(lines())))
+    print(find_longest(parse(stdin)))

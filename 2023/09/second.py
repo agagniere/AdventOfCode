@@ -1,5 +1,6 @@
+from sys import stdin
+
 from first import parse
-from utils import lines
 
 
 def extrapolate(sequence: list[int]) -> int:
@@ -12,7 +13,7 @@ def part2(lines) -> int:
     return sum(extrapolate(parse(line)) for line in lines)
 
 if __name__ == '__main__':
-    print(part2(lines()))
+    print(part2(stdin))
 
 # ------------------------------
 

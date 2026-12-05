@@ -1,7 +1,6 @@
 import re
 from collections import namedtuple
-
-from utils import lines
+from sys import stdin
 
 Part = namedtuple('Part', 'x m a s')
 
@@ -37,7 +36,7 @@ def create_workflow(instructions):
 
 def read_workflow(lines):
     result = {}
-    for line in lines:
+    for line in map(str.strip, lines):
         if not line:
             break
         name, code = line.split('{')
@@ -46,7 +45,7 @@ def read_workflow(lines):
     return result
 
 def read_parts(lines):
-    for line in lines:
+    for line in map(str.strip, lines):
         as_dict = {}
         for field in line[1:-1].split(','):
             name, value = field.split('=')
@@ -55,12 +54,12 @@ def read_parts(lines):
 
 if __name__ == '__main__':
 
-    workflows = read_workflow(lines())
+    workflows = read_workflow(stdin)
 
     accepted = []
     workflows['R'] = lambda p: None
     workflows['A'] = lambda p: accepted.append(part)
-    for part in read_parts(lines()):
+    for part in read_parts(stdin):
         current = 'in'
         while current:
             current = workflows[current](part)

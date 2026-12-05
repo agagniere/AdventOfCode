@@ -1,4 +1,4 @@
-from utils import lines
+from sys import stdin
 
 
 def toIntegerSet(string: str) -> set[int]:
@@ -12,7 +12,7 @@ def score(line: str) -> int:
     return 1 << (len(win) - 1) if win else 0
 
 if __name__ == '__main__':
-    print(sum(map(score, lines())))
+    print(sum(map(score, stdin)))
 
 # ------------------------------
 

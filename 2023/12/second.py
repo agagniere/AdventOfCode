@@ -1,5 +1,6 @@
+from sys import stdin
+
 from first import count_arrangements, parse
-from utils import lines
 
 
 def expand(springs: str, groups: tuple[int]) -> (str, tuple[int]):
@@ -9,7 +10,7 @@ def part2(lines) -> int:
     return sum(count_arrangements(*expand(*parse(line))) for line in lines)
 
 if __name__ == '__main__':
-    print(part2(lines()))
+    print(part2(stdin))
     print(count_arrangements.cache_info())
 
 # ------------------------------

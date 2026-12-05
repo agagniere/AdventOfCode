@@ -1,8 +1,9 @@
 from collections import Counter, defaultdict, deque, namedtuple
 from heapq import heappop, heappush
+from sys import stdin
 
 from first import Node, parse
-from utils import Point, lines
+from utils import Point
 
 
 def crucible(board, end):
@@ -50,4 +51,4 @@ def crucible(board, end):
 
 
 if __name__ == '__main__':
-    print(crucible(*parse(lines())))
+    print(crucible(*parse(stdin)))

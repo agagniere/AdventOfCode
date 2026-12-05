@@ -1,6 +1,5 @@
 import re
-
-from utils import lines
+from sys import stdin
 
 form = re.compile(r'^(\w+) = \((\w+), (\w+)\)')
 
@@ -9,7 +8,7 @@ def parse_single(line: str) -> tuple[str]:
 
 def parse(lines) -> dict[str, dict[str, str]]:
     result = dict()
-    for line in lines:
+    for line in map(str.strip, lines):
         node, left, right = parse_single(line)
         result[node] = {'L': left, 'R': right}
     return result
@@ -27,7 +26,7 @@ def navigate(network: dict, instructions: str, start: str = 'AAA') -> int:
 if __name__ == '__main__':
     instructions = input()
     input()
-    network = parse(lines())
+    network = parse(stdin)
     print(navigate(network, instructions))
 
 # ------------------------------

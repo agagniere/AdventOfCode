@@ -1,15 +1,8 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 def split(lines) -> list:
     "Split list into multiple lists with no empty elements"
 
     zone = []
-    for line in lines:
+    for line in map(str.strip, lines):
         if line:
             zone.append(line)
         elif zone:

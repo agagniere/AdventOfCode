@@ -1,10 +1,3 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 class Point:
     def __init__(self, x, y, z): self.x, self.y, self.z = x, y, z
     def taxi_distance(self, other): return sum(abs(s - o) for s, o in zip(self, other))

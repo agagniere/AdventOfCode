@@ -1,7 +1,7 @@
 from collections import Counter
+from sys import stdin
 
 from first import CamelCards, Hand
-from utils import lines
 
 
 class CamelCardsVariant(CamelCards):
@@ -21,7 +21,7 @@ class CamelCardsVariant(CamelCards):
         return tuple(best)
 
 if __name__ == '__main__':
-    print(CamelCardsVariant.total_winnings(lines()))
+    print(CamelCardsVariant.total_winnings(stdin))
 
 # ------------------------------
 

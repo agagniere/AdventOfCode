@@ -1,4 +1,6 @@
-from utils import Point, lines
+from sys import stdin
+
+from utils import Point
 
 # Constants
 
@@ -69,7 +71,7 @@ def visualize(lines):
 # Entrypoint
 
 if __name__ == '__main__':
-    board = list(lines())
+    board = list(map(str.strip, stdin))
     visualize(board)
     print(part1(board))
 

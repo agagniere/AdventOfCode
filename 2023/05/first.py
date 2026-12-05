@@ -1,6 +1,7 @@
 from collections import defaultdict
+from sys import stdin
 
-from utils import debug, lines
+from utils import debug
 
 
 def parser(lines):
@@ -8,7 +9,7 @@ def parser(lines):
     source = None
     destination = None
     conversions = []
-    for line in lines:
+    for line in map(str.strip, lines):
         if not line:
             if source:
                 yield source, destination, conversions
@@ -28,7 +29,7 @@ if __name__ == '__main__':
     target = defaultdict(list)
     target['seed'] += map(int, input().split(':')[1].split())
 
-    for domain, codomain, conversions in parser(lines()):
+    for domain, codomain, conversions in parser(stdin):
         to_convert = target[domain]
         debug(f'f:  {domain:11} |->', codomain)
         for subdomain, delta in conversions:

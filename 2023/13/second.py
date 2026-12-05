@@ -1,5 +1,7 @@
+from sys import stdin
+
 from first import Part1
-from utils import Point, lines, split
+from utils import Point, split
 
 
 class Part2(Part1):
@@ -16,7 +18,7 @@ class Part2(Part1):
         return 0
 
 if __name__ == '__main__':
-    print(Part2.process(split(lines())))
+    print(Part2.process(split(stdin)))
 
 # ------------------------------
 

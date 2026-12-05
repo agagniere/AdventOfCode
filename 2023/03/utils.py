@@ -1,10 +1,3 @@
-def lines():
-    while True:
-        try:
-            yield input()
-        except:
-            break
-
 class Point:
     def __init__(self, x, y): self.x, self.y = x, y
     def neighbors(self):

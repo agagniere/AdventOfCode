@@ -1,5 +1,6 @@
 from collections import defaultdict
-from utils import Point, lines
+from utils import Point
+import sys
 
 def parse(lines):
     garden = set()
@@ -28,4 +29,4 @@ def part2(garden, start, dim, steps):
     return sum(map(len, previous.values()))
 
 if __name__ == '__main__':
-    print(part2(*parse(lines()), 40))
+    print(part2(*parse((line.strip('\n') for line in sys.stdin)), 40))

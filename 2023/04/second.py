@@ -1,6 +1,5 @@
 from collections import defaultdict
-
-from utils import lines
+from sys import stdin
 
 
 def toIntegerSet(string: str) -> set[int]:
@@ -21,7 +20,7 @@ def countPerCard(lines) -> dict[int, int]:
     return dict(count)
 
 if __name__ == '__main__':
-    print(sum(countPerCard(lines()).values()))
+    print(sum(countPerCard(stdin).values()))
 
 # ------------------------------
 

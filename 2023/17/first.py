@@ -1,12 +1,13 @@
 from collections import Counter, defaultdict, deque, namedtuple
 from heapq import heappop, heappush
+from sys import stdin
 
-from utils import Point, lines
+from utils import Point
 
 
 def parse(lines):
     board = {}
-    for y, line in enumerate(lines):
+    for y, line in enumerate(map(str.strip, lines)):
         for x, c in enumerate(line):
             board[(x, y)] = int(c)
     return board, Point(x, y)
@@ -64,4 +65,4 @@ def crucible(board, end):
 
 
 if __name__ == '__main__':
-    print(crucible(*parse(lines())))
+    print(crucible(*parse(stdin)))

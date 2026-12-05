@@ -1,9 +1,12 @@
-from utils import Point, lines
+from sys import stdin
+
+from utils import Point
+
 
 def parse(lines):
     garden = set()
     start = None
-    for y, line in enumerate(lines):
+    for y, line in enumerate(map(str.strip, lines)):
         for x, c in enumerate(line):
             if c != '#':
                 garden.add((x,y))
@@ -22,4 +25,4 @@ def part1(garden, start, steps):
     return len(previous)
 
 if __name__ == '__main__':
-    print(part1(*parse(lines()), 64))
+    print(part1(*parse(stdin), 64))

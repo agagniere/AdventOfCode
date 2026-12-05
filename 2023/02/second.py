@@ -1,11 +1,10 @@
 from collections import defaultdict
 from math import prod
-
-from utils import lines
+from sys import stdin
 
 
 def power(line):
-    game, draws = line.split(': ')
+    game, draws = line.strip().split(': ')
     maximum = defaultdict(int)
     for draw in draws.split('; '):
         for group in draw.split(', '):
@@ -15,4 +14,4 @@ def power(line):
     return prod(maximum.values())
 
 if __name__ == '__main__':
-    print(sum(map(power, lines())))
+    print(sum(map(power, stdin)))

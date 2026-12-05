@@ -1,5 +1,7 @@
+from sys import stdin
+
 from first import DISPLAY, TILES, find_loop, parse
-from utils import Point, lines
+from utils import Point
 
 # Constants
 
@@ -26,7 +28,7 @@ def enclosed(lines, loop: set[Point]) -> set[Point]:
     return set(result)
 
 def part2(lines, visualize = False):
-    board = list(lines)
+    board = list(map(str.strip, lines))
     board_map, start = parse(board)
     loop = find_loop(board_map, start)
     board[start.y] = board[start.y][:start.x] + restore_start(start, loop[start]) + board[start.y][start.x + 1:]
@@ -40,7 +42,7 @@ def part2(lines, visualize = False):
 # Entrypoint
 
 if __name__ == '__main__':
-    print(part2(lines(), True))
+    print(part2(stdin, True))
 
 # ------------------------------
 

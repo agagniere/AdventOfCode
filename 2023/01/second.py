@@ -1,4 +1,4 @@
-from utils import lines
+from sys import stdin
 
 spelled = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
 digit_from_string = {digit: i + 1 for i, digit in enumerate(spelled)}
@@ -15,4 +15,4 @@ def extractValue(line: str) -> int:
     return 10 * digits[0] + digits[-1]
 
 if __name__ == '__main__':
-    print(sum(map(extractValue, lines())))
+    print(sum(map(extractValue, stdin)))

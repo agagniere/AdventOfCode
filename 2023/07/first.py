@@ -1,6 +1,5 @@
 from collections import Counter, namedtuple
-
-from utils import lines
+from sys import stdin
 
 Hand = namedtuple('Hand', ['type', 'card_values', 'bid'])
 
@@ -29,7 +28,7 @@ class CamelCards:
         return sum(cls.wins(i, hand) for i, hand in enumerate(hands, 1))
 
 if __name__ == '__main__':
-    print(CamelCards.total_winnings(lines()))
+    print(CamelCards.total_winnings(stdin))
 
 # ------------------------------
 

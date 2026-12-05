@@ -1,4 +1,4 @@
-from utils import lines
+from sys import stdin
 
 threshold = {
     'red': 12,
@@ -7,7 +7,7 @@ threshold = {
 }
 
 def is_possible(line):
-    game, draws = line.split(': ')
+    game, draws = line.strip().split(': ')
     for draw in draws.split('; '):
         for group in draw.split(', '):
             count, color = group.split(' ')
@@ -17,4 +17,4 @@ def is_possible(line):
     return True
 
 if __name__ == '__main__':
-    print(sum([i + 1 for i, line in enumerate(lines()) if is_possible(line)]))
+    print(sum([i + 1 for i, line in enumerate(stdin) if is_possible(line)]))

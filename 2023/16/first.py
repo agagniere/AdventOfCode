@@ -1,6 +1,7 @@
 from collections import defaultdict
+from sys import stdin
 
-from utils import Point, lines
+from utils import Point
 
 
 def count_energy(board: list[str], start: Point, direction: (int, int)) -> int:
@@ -27,4 +28,4 @@ def count_energy(board: list[str], start: Point, direction: (int, int)) -> int:
     return len(seen)
 
 if __name__ == '__main__':
-    print(count_energy(list(lines()), Point(0, 0), (1, 0)))
+    print(count_energy(list(map(str.strip, stdin)), Point(0, 0), (1, 0)))

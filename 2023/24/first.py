@@ -1,6 +1,8 @@
-from utils import lines, Point
 from collections import namedtuple
 from collections.abc import Iterable
+from sys import stdin
+
+from utils import Point
 
 Hail = namedtuple('Hail', ['pos', 'vel'])
 
@@ -38,4 +40,4 @@ def part1(lines: Iterable[str], bounds: MyRange) -> int:
     return count
 
 if __name__ == '__main__':
-    print(part1(lines(), MyRange(200000000000000, 400000000000000)))
+    print(part1(stdin, MyRange(200000000000000, 400000000000000)))

@@ -1,8 +1,8 @@
 import re
 from math import lcm
+from sys import stdin
 
 from first import navigate, parse
-from utils import lines
 
 
 def ghost_solve(network: map, instructions: str) -> int:
@@ -15,7 +15,7 @@ def ghost_solve(network: map, instructions: str) -> int:
 if __name__ == '__main__':
     instructions = input()
     input()
-    network = parse(lines())
+    network = parse(stdin)
     print(ghost_solve(network, instructions))
 
 # ------------------------------
