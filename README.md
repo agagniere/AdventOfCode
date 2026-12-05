@@ -24,33 +24,49 @@ Total stars: 303*
 
 ### Commited in this repo
 
-| Day |[2015](https://adventofcode.com/2015)|[2017](https://adventofcode.com/2017)|[2018](https://adventofcode.com/2018)|[2019](https://adventofcode.com/2019)|[2020](https://adventofcode.com/2020)|[2021](https://adventofcode.com/2021)|[2022](https://adventofcode.com/2022)|[2023](https://adventofcode.com/2023)|[2024](https://adventofcode.com/2024)|[2025](https://adventofcode.com/2025)|[2026](https://adventofcode.com/2026)|
-| --: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| 01  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
-| 02  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
-| 03  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
-| 04  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
-| 05  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||:star::star:
-| 06  ||:star::star:|||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 07  ||:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 08  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|
-| 09  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 10  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|
-| 11  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 12  |||||:star::star:|:star::star:|:star::star:|:star::star:|||
-| 13  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 14  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 15  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 16  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 17  |||||:star::star:|:star::star:|:star::star:|:star::star:|||
-| 18  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:||
-| 19  |||||:star::star:||:star::star:|:star::star:|:star::star:||
-| 20  |||||:star:|:star::star:|:star::star:|:star:|||
-| 21  |||||:star::star:|:star::star:|:star::star:|:star:|||
-| 22  |||||:star::star:|:star:|:star::star:|:star::star:|||
-| 23  |||||||:star::star:|:star:|||
-| 24  |||||:star::star:|:star::star:|:star::star:|:star:|||
-| 25  |||||:star:|:star:|:star::star:||:star:||
-| Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35 | 8 | 10
+| Day |[2025](https://adventofcode.com/2025)|[2026](https://adventofcode.com/2026)|
+| --: | :--------: | :--------: |
+| 01  |:star::star:|:star::star:
+| 02  |:star::star:|:star::star:
+| 03  ||:star::star:
+| 04  ||:star::star:
+| 05  ||:star::star:
+| 06  ||
+| 07  ||
+| 08  |:star::star:|
+| 09  ||
+| 10  |:star::star:|
+| 11  ||
+| 12  ||
+| Total | 8 | 10
+
+| Day |[2015](https://adventofcode.com/2015)|[2017](https://adventofcode.com/2017)|[2018](https://adventofcode.com/2018)|[2019](https://adventofcode.com/2019)|[2020](https://adventofcode.com/2020)|[2021](https://adventofcode.com/2021)|[2022](https://adventofcode.com/2022)|[2023](https://adventofcode.com/2023)|[2024](https://adventofcode.com/2024)|
+| --: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 01  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 02  |:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 03  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 04  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 05  |:star::star:|:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 06  ||:star::star:|||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 07  ||:star::star:||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 08  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 09  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 10  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 11  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 12  |||||:star::star:|:star::star:|:star::star:|:star::star:|
+| 13  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 14  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 15  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 16  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 17  |||||:star::star:|:star::star:|:star::star:|:star::star:|
+| 18  |||||:star::star:|:star::star:|:star::star:|:star::star:|:star::star:
+| 19  |||||:star::star:||:star::star:|:star::star:|:star::star:
+| 20  |||||:star:|:star::star:|:star::star:|:star:|
+| 21  |||||:star::star:|:star::star:|:star::star:|:star:|
+| 22  |||||:star::star:|:star:|:star::star:|:star::star:|
+| 23  |||||||:star::star:|:star:|
+| 24  |||||:star::star:|:star::star:|:star::star:|:star:|
+| 25  |||||:star:|:star:|:star::star:||:star:
+| Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35
 
 Total stars: 277
