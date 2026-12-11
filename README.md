@@ -7,7 +7,7 @@ My solutions for the [Advent of Code](https://adventofcode.com), a challenge sta
 ### Self-report
 
 ```
-[2026] 10* / 24*
+[2026] 19* / 24*
 [2025] 24* / 24*
 [2024] 39* / 50*
 [2023] 45* / 50*
@@ -32,13 +32,13 @@ Total stars: 303*
 | 04  ||:star::star:
 | 05  ||:star::star:
 | 06  ||
-| 07  ||
-| 08  |:star::star:|
+| 07  ||:star::star:
+| 08  |:star::star:|:star::star:
 | 09  ||
-| 10  |:star::star:|
+| 10  |:star::star:|:star::star:
 | 11  ||
 | 12  ||
-| Total | 8 | 10
+| Total | 8 | 16
 
 | Day |[2015](https://adventofcode.com/2015)|[2017](https://adventofcode.com/2017)|[2018](https://adventofcode.com/2018)|[2019](https://adventofcode.com/2019)|[2020](https://adventofcode.com/2020)|[2021](https://adventofcode.com/2021)|[2022](https://adventofcode.com/2022)|[2023](https://adventofcode.com/2023)|[2024](https://adventofcode.com/2024)|
 | --: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -69,4 +69,4 @@ Total stars: 303*
 | 25  |||||:star:|:star:|:star::star:||:star:
 | Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35
 
-Total stars: 277
+Total stars: 285
