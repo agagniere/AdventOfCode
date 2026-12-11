@@ -69,4 +69,4 @@ Total stars: 303*
 | 25  |||||:star:|:star:|:star::star:||:star:
 | Total | 10 | 14 | 4 | 12 | 46 | 44 | 50 | 44 | 35
 
-Total stars: 285
+Total stars: 283
